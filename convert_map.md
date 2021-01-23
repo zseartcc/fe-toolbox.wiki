@@ -6,6 +6,6 @@ Will convert one of these video maps formats ...
 - VideoMap (vSTARS)
 - GeoMap (vERAM)
 - sct2 diagram (VRC)
-- AutoCAD script
+- AutoCAD script (.scr file)
 
 The video map should be by itself in its own file. Make sure there is only *one* video map per file.
