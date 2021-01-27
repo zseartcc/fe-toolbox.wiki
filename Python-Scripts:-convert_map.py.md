@@ -8,4 +8,4 @@ Will convert one of these video map formats ...
 - sct2 diagram (VRC)
 - AutoCAD script (.scr file)
 
-The video map should be by itself in its own file. Make sure there is only *one* video map per file.
+The input video map should be by itself in its own file. Make sure there is only *one* video map per file.
