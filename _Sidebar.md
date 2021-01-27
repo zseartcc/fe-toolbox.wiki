@@ -3,4 +3,4 @@
 - Python Scripts
   - [convert_map.py](https://github.com/zseartcc/fe-toolbox/wiki/Python-Scripts:-convert_map.py)
 
-- [Syntax Highlighting]()
+- [Syntax Highlighting](https://github.com/zseartcc/fe-toolbox/wiki/Syntax-Highlighting)
