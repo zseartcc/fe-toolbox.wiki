@@ -2,7 +2,7 @@ When prompted, select one or more vSTARS/vERAM facility files (the .gz ones).
 
 Then, when prompted, select a VRC alias file (.txt).
 
-For each of your selected facilities, this script will replace their current aliases with the ones from the .txt file you selected.
+For each of the selected facilities, this script will replace their current aliases with the ones from the .txt file you selected.
 
 ___
 
