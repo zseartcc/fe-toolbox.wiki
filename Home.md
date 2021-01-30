@@ -1,3 +1,3 @@
 Welcome to the fe-toolbox wiki!
 
-*The easiest way to get these scripts is by downloading them from [dist](https://github.com/zseartcc/fe-toolbox/tree/main/dist), not the root folder.*
+*The easiest way to get these scripts is by downloading the latest release.*
