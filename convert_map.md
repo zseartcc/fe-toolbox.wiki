@@ -9,3 +9,5 @@ Will convert one of these video map formats ...
 - AutoCAD script (.scr file)
 
 The input video map should be by itself in its own file. Make sure there is only *one* video map per file.
+
+Run the script and follow the prompts.
