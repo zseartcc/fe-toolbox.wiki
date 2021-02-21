@@ -7,4 +7,4 @@ For each of the selected facilities, this script will replace its current aliase
 ___
 
 You also can run this script from the command line.
-Run `update_aliases.pyz --help` to learn more.
+Run with the argument `--help` to learn more.
